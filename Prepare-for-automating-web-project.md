@@ -1,5 +1,3 @@
-## Prepare for automating web project
-
 ### 1. Install Python and Selenium
 
 Refer to [Python wiki page](https://www.python.org/), install python software.

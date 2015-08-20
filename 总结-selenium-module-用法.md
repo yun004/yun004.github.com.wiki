@@ -12,12 +12,17 @@ C. Firefox我试了设置profile，但最终没有成功。如果有哪位仁兄
 # -*- coding: mbcs -*-
 #!/usr/bin/env python
 import unittest
+
 import os
+
 import cx_Oracle  
+
 from selenium import webdriver
+
 from selenium.webdriver.common.keys import Keys
 
 class webtester:
+
     def __init__(self,URI,method):
         self.driver = ''
 

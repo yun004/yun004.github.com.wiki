@@ -42,11 +42,12 @@ class webtester:
             self.driver.quit()
             
     def setup(self,screenshot):
-        assert u"系统登录" in self.driver.title
-        elem = self.driver.find_element_by_name("username").send_keys("xxxx")
-        self.driver.find_element_by_name("password").send_keys("xxxxx")
 
-        btn = self.driver.find_element_by_xpath("//button[@type='xxx']")
+        assert u"系统登录" in self.driver.title
+        elem = self.driver.find_element_by_name("username").send_keys("88322803")
+        self.driver.find_element_by_name("password").send_keys("sasser445")
+
+        btn = self.driver.find_element_by_xpath("//button[@type='button']")
         btn.click()
         btn.submit()
         self.driver.get_screenshot_as_file(screenshot)

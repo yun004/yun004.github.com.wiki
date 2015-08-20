@@ -6,8 +6,7 @@ B. Chrome浏览器用chromedriver.exe去自动访问浏览器,这个文件放置
 
 C. Firefox我试了设置profile，但最终没有成功。如果有哪位仁兄调试通过的话，可以跟我分享一下。
 
-# -*- coding: mbcs -*-
-#!/usr/bin/env python
+下面是程序代码。
 import unittest
 import os
 import cx_Oracle  

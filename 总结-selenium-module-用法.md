@@ -8,10 +8,12 @@ C. Firefox我试了设置profile，但最终没有成功。如果有哪位仁兄
 
 <code>
 下面是程序代码。
+<code>
 ##########################
 # -*- coding: mbcs -*-
 #!/usr/bin/env python
 ##########################
+<code>
 import unittest
 import os
 import cx_Oracle  
@@ -56,4 +58,3 @@ class webtester:
     def teardown(self):
         self.driver.implicitly_wait(60)
         self.driver.quit()
-</code>

@@ -6,8 +6,8 @@ B. Chrome浏览器用chromedriver.exe去自动访问浏览器,这个文件放置
 
 C. Firefox我试了设置profile，但最终没有成功。如果有哪位仁兄调试通过的话，可以跟我分享一下。
 
-下面是程序代码。
 
+下面是程序代码。
 
 import unittest
 import os
@@ -40,7 +40,6 @@ class webtester:
             self.driver.quit()
             
     def setup(self,screenshot):
-
         assert u"系统登录" in self.driver.title
         elem = self.driver.find_element_by_name("username").send_keys("xxxx")
         self.driver.find_element_by_name("password").send_keys("xxxxx")

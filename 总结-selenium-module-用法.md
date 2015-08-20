@@ -6,47 +6,47 @@ B. Chrome浏览器用chromedriver.exe去自动访问浏览器,这个文件放置
 
 C. Firefox我试了设置profile，但最终没有成功。如果有哪位仁兄调试通过的话，可以跟我分享一下。
 
-import unittest
-import os
-import cx_Oracle  
-from selenium import webdriver
-from selenium.webdriver.common.keys import Keys
-
-class webtester:
-    def __init__(self,URI,method):
-        self.driver = ''
-
-        try:
-            chromedriver = "C:\Users\Administrator\AppData\Local\Google\Chrome\Application\chromedriver.exe"
-            os.environ["webdriver.chrome.driver"] = chromedriver
-
-            if method == 'ie':
-                driver = webdriver.Ie()
-                driver.maximize_window()
+    import unittest
+    import os
+    import cx_Oracle  
+    from selenium import webdriver
+    from selenium.webdriver.common.keys import Keys
+    
+    class webtester:
+        def __init__(self,URI,method):
+            self.driver = ''
+    
+            try:
+                chromedriver = "C:\Users\Administrator\AppData\Local\Google\Chrome\Application\chromedriver.exe"
+                os.environ["webdriver.chrome.driver"] = chromedriver
+    
+                if method == 'ie':
+                    driver = webdriver.Ie()
+                    driver.maximize_window()
+                    
+                elif method == 'firefox':
+                    #driver = webdriver.Firefox()
+                    pass
+                elif method == 'chrome':
+                    driver = webdriver.Chrome(chromedriver)
+           
+                driver.get(URI)
+                self.driver = driver
+                self.driver.implicitly_wait(30)
+            except:
+                self.driver.quit()
                 
-            elif method == 'firefox':
-                #driver = webdriver.Firefox()
-                pass
-            elif method == 'chrome':
-                driver = webdriver.Chrome(chromedriver)
-       
-            driver.get(URI)
-            self.driver = driver
-            self.driver.implicitly_wait(30)
-        except:
+        def setup(self,screenshot):
+    
+            assert u"系统登录" in self.driver.title
+            elem = self.driver.find_element_by_name("username").send_keys("xxxx")
+            self.driver.find_element_by_name("password").send_keys("xxx")
+    
+            btn = self.driver.find_element_by_xpath("//button[@type='button']")
+            btn.click()
+            btn.submit()
+            self.driver.get_screenshot_as_file(screenshot)
+    
+        def teardown(self):
+            self.driver.implicitly_wait(60)
             self.driver.quit()
-            
-    def setup(self,screenshot):
-
-        assert u"系统登录" in self.driver.title
-        elem = self.driver.find_element_by_name("username").send_keys("xxxx")
-        self.driver.find_element_by_name("password").send_keys("xxx")
-
-        btn = self.driver.find_element_by_xpath("//button[@type='button']")
-        btn.click()
-        btn.submit()
-        self.driver.get_screenshot_as_file(screenshot)
-
-    def teardown(self):
-        self.driver.implicitly_wait(60)
-        self.driver.quit()

@@ -22,7 +22,7 @@ C. Firefox我试了设置profile，但最终没有成功。如果有哪位仁兄
     
                 if method == 'ie':
                     driver = webdriver.Ie()
-                    driver.maximize_window()
+                    driver.maximize_window()  ###最大化窗口不起作用
                     
                 elif method == 'firefox':
                     #driver = webdriver.Firefox()
@@ -38,7 +38,7 @@ C. Firefox我试了设置profile，但最终没有成功。如果有哪位仁兄
                 
         def setup(self,screenshot):
     
-            assert u"系统登录" in self.driver.title
+            assert u"xxx" in self.driver.title
             elem = self.driver.find_element_by_name("username").send_keys("xxxx")
             self.driver.find_element_by_name("password").send_keys("xxx")
     

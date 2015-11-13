@@ -1,1 +1,1 @@
-从11月13日，起开始抓孩子学习，自己也需要不断进步。学习摄影,面向对象。
+A true friend is known in the day of adversity.

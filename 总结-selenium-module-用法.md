@@ -4,7 +4,7 @@ A. IE浏览器用IEDriver.dll去自动访问浏览器，这个文件放置在C:\
 
 B. Chrome浏览器用chromedriver.exe去自动访问浏览器,这个文件放置在Chrome这个程序的目录下。
 
-C. Firefox我试了设置profile，但最终没有成功。如果有哪位仁兄调试通过的话，可以跟我分享一下。
+C. Firefox我试了设置profile，但最终没有成功。如果有哪位仁兄调试通过的话，可以跟我分享一下。终于，找到原因了。是版本不支持。需要update到48版本，就可以了。
 
     import unittest
     import os

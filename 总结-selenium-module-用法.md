@@ -6,6 +6,8 @@ B. Chrome浏览器用chromedriver.exe去自动访问浏览器,这个文件放置
 
 C. Firefox我试了设置profile，但最终没有成功。如果有哪位仁兄调试通过的话，可以跟我分享一下。终于，找到原因了。是版本不支持。需要update到48版本，就可以了。
 
+D.Selenium downlowd page. http://selenium-release.storage.googleapis.com/index.html
+
     import unittest
     import os
     import cx_Oracle  

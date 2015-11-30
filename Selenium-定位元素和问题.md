@@ -1,6 +1,6 @@
 一.定位元素
 
-1.id/name/tag/link text/class name
+1.用id/name/tag/link text/class name定位元素
 
   find_element_by_id&find_elements_by_id
   
@@ -14,11 +14,11 @@
 
   find_element_by_class_name&find_elements_by_class_name
 
-2.css
+2.用css定位元素
    
   find_element_by_css_selector&find_elements_by_css_selector
 
-3.xpath
+3.用xpath定位元素
 
   find_element_by_xpath&find_elements_by_xpath
 

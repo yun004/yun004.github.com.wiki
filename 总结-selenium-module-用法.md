@@ -8,6 +8,8 @@ C. Firefox我试了设置profile，但最终没有成功。如果有哪位仁兄
 
 D.Selenium downlowd page. http://selenium-release.storage.googleapis.com/index.html
 
+E.Firefox(46.0.1) support selenium(2.53.1) version
+
     import unittest
     import os
     import cx_Oracle  

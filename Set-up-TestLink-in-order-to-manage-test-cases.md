@@ -7,4 +7,4 @@
 3. Untar Testlink package 
 
 4. Start http server 
-   http://172.29.0.242/testlink/index.php 
+   http://xxx.xx.0.xxx/testlink/index.php 
